@@ -2,14 +2,21 @@
 ## Group Notes
 
 
-Login navigates to destination
-LoginUser makes backend requests
+- Login navigates to destination
+- LoginUser makes backend requests
 
-status of Search?
+- logged in, show some registered user functionality
+
+Search
+- how many results 
+
 
 ### sign up page
  - account create based on RateMyProf - create as tenant or landlord
  - add city
+
+
+
 
 ---- 
 ## Jeff's notes (beware!!)
