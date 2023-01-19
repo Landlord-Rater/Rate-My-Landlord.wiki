@@ -1,4 +1,6 @@
 
+## Group Notes
+
 
 
 
@@ -6,6 +8,7 @@
 
 
 ---- 
+## Jeff's notes (beware!!)
 
 ### Front end:
 - Change all components to functional components (e.g. App component)
