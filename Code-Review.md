@@ -2,8 +2,11 @@
 ## Group Notes
 
 
+Login navigates to destination
+LoginUser makes backend requests
 
 
+Search doesn't work?
 
 
 
