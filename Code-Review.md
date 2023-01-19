@@ -5,10 +5,11 @@
 Login navigates to destination
 LoginUser makes backend requests
 
+status of Search?
 
-Search doesn't work?
-
-
+### sign up page
+ - account create based on RateMyProf - create as tenant or landlord
+ - add city
 
 ---- 
 ## Jeff's notes (beware!!)
