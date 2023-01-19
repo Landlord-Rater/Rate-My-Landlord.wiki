@@ -6,6 +6,7 @@
 - LoginUser makes backend requests
 
 - logged in, show some registered user functionality
+- App 
 
 Search
 - how many results 
@@ -14,6 +15,8 @@ Search
 ### sign up page
  - account create based on RateMyProf - create as tenant or landlord
  - add city
+
+
 
 
 
